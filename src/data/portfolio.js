@@ -61,7 +61,7 @@ export const technology = [
     slug: 'bsa-eagle-project', title: 'BSA Eagle Project', cover: 'RiXDLJrqNk2MhUJixhCyfe0ly5Q.jpg',
     intro: "For my Eagle Scout project with the Boy Scouts of America, I designed and built custom greenhouse shelving for the Plainsboro Preserve to support its environmental education programs and plant cultivation efforts. I led fundraising among peers and the wider community to finance the build, and consulted with experienced carpenters to refine my approach to structural design and material selection. The result was a durable, purpose-built installation that continues to serve the Preserve's mission.",
     paragraphs: [],
-    images: ['UTSho9P7GpM8P65AVyfprJzAQI.jpg','M7KVbB2pTLgu35mX9ky7ReeLp5A.jpg','mquPfrQ3o4Gwz7u7vQJruL6wji0.jpg','2N2mqjXq0H0ypc3D7iRdFyFHkK4.jpg'],
+    images: ['UTSho9P7GpM8P65AVyfprJzAQI.jpg','M7KVbB2pTLgu35mX9ky7ReeLp5A.jpg','mquPfrQ3o4Gwz7u7vQJruL6wji0.jpg','2N2mqjXq0H0ypc3D7iRdFyFHkK4.jpg','bsa-eagle-greenhouse.jpg'],
   },
 ];
 export const asset = name => `/assets/images/${name}`;
